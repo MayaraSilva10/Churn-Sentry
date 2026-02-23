@@ -1,0 +1,33 @@
+# 🛡️ Churn Sentry: Inteligência Preditiva na Retenção de Clientes
+
+O **Churn Sentry** é uma solução de Data Science focada na identificação antecipada de clientes com alto risco de evasão. Através da análise de padrões históricos, o projeto transforma dados brutos em inteligência estratégica para mitigar a perda de receita.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/MayaraSilva10/Churn-Sentry/blob/main/LICENSE)
+
+## 🎯 1. Motivação e Valor de Negócio
+
+A retenção é mais barata que a aquisição. O churn impacta diretamente o LTV (*Lifetime Value*) e o CAC (*Customer Acquisition Cost*). 
+
+Este projeto demonstra como intervenções proativas — fundamentadas em modelos de Machine Learning — permitem que empresas implementem ofertas personalizadas e suporte aprimorado exatamente no momento crítico da jornada do cliente, protegendo o faturamento.
+
+## 📊 2. Conjunto de Dados
+
+O dataset integra múltiplas dimensões do comportamento do cliente:
+* **Demografia:** Perfil e segmentação.
+* **Comportamento:** Histórico de uso e engajamento com o produto.
+* **Financeiro:** Dados de faturamento e métodos de pagamento.
+* **Interações:** Registros de suporte e pontos de contato.
+
+> *Detalhes técnicos sobre o processamento e a engenharia de atributos (Feature Engineering) estão disponíveis na seção de **Notebooks**.*
+
+## 📂 3. Estrutura do Projeto
+
+Organização focada em reprodutibilidade e escalabilidade:
+
+```text
+├── data/               # Dados brutos e processados
+├── notebooks/          # Exploração (EDA) e Modelagem
+├── src/                # Scripts Python (funções modulares)
+├── reports/            # Gráficos e relatórios de performance
+├── requirements.txt    # Dependências do projeto
+└── README.md           # Documentação principal
